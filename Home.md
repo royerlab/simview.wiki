@@ -5,4 +5,4 @@ Simultaneous MultiView Lightsheet Microscope Wiki
 In this wiki we document the hardware and software for building a simultaneous multiView lightsheet microscope.
 
 
-[]()
+[Hardware parts list](Multiview-Lightsheet-Microscope-Parts-List)
