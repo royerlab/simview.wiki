@@ -1,12 +1,22 @@
+
+# Electronics:
 - Desktop Computer (follow min recommendations here: hcimage.com/assets/pdfs/PC%20for%20Orca-Flash4%20V3LT+(20180619).pdf)
 - DAQ card: NI PCIe-7852R  ( www.ni.com/en-us/support/model.pcie-7852.html )
 - Cameras: 2x Orca zflash 4.0 V3 ( www.hamamatsu.com/us/en/product/cameras/cmos-cameras/C13440-20CU.html )
-- Piezo controllers: PI E-754 ( www.physikinstrumente.store/us/e-754.1cd/ )
-- Piezo Actuators: P-628.1CD ( www.pi-usa.us/en/products/piezo-flexure-nanopositioners/x-linear-piezo-flexure-nanopositioning-stages/p-6201-p-6291-pihera-piezo-linear-stage-202300 )
 - Coarse Objective stage hub: Thorlabs' KCH601 ( https://www.thorlabs.com/thorproduct.cfm?partnumber=KCH601 )
 - Coarse Objective stage controllers: 4x KDC101 ( https://www.thorlabs.com/thorproduct.cfm?partnumber=KDC101 ) 
-- Stage frame: 4x XR50P( https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_ID=11538 )
+- Piezo controllers: PI E-754 ( www.physikinstrumente.store/us/e-754.1cd/ )
+
+# Optics
+
+# Mechanics:
+- Piezo Actuators: P-628.1CD ( www.pi-usa.us/en/products/piezo-flexure-nanopositioners/x-linear-piezo-flexure-nanopositioning-stages/p-6201-p-6291-pihera-piezo-linear-stage-202300 )
+- Stage frame: 4x XR50P ( https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_ID=11538 )
+- Stage motors: Thorlabs Z825B ( https://www.thorlabs.com/thorproduct.cfm?partnumber=Z825B )
+
 ...
+
+Note:
 @Yang: please complete this list to include all needed galvos, cables, fibers, lasers, manufactured aluminium adapters/chambers, galvo controllers, etc...
 
 
