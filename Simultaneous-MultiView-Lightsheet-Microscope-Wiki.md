@@ -8,4 +8,4 @@ In this wiki we document the hardware and software for building a simultaneous m
 - [Control software (ClearControl)](Control-Software)
 - [Hardware building guide](Hardware-Building-Guide)
 - [Software setup instructions](Software-Setup-Instructions)
-- [Image data processing pipeline with DEXP](Image-Data-Processing-Pipeline)
+- [Image data processing pipeline with DEXP](Image-Data-Processing-with-DEXP)
