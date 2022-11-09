@@ -14,6 +14,8 @@
 - Thorlabs 125mm 1inch achromatic doublet lens (AC254-125-A-ML)
 - Thorlabs 150mm 1inch achromatic doublet lens (AC254-150-A-ML)
 - Thorlabs 75mm 1inch achromatic doublet lens (AC254-075-A-ML)
+- Thorlabs 100mm 1inch achromatic doublet lens (AC254-100-A-ML)
+
 
 
 
