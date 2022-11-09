@@ -8,6 +8,12 @@
 - Piezo controllers: PI E-754 ( www.physikinstrumente.store/us/e-754.1cd/ )
 
 # Optics
+- Illumination Objective lens: N10XW-PF - 10X Nikon CFI Plan Fluorite Objective, 0.30 NA, 3.5 mm WD
+- Detection Objective lens: N16XLWD-PF - 16X Nikon CFI LWD Plan Fluorite Objective, 0.80 NA, 3.0 mm WD
+-
+
+
+<br class="Apple-interchange-newline">
 
 # Mechanics:
 - Piezo Actuators: P-628.1CD ( www.pi-usa.us/en/products/piezo-flexure-nanopositioners/x-linear-piezo-flexure-nanopositioning-stages/p-6201-p-6291-pihera-piezo-linear-stage-202300 )
