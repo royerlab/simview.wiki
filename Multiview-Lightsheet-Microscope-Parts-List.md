@@ -10,7 +10,15 @@
 # Optics
 - Illumination Objective lens: N10XW-PF - 10X Nikon CFI Plan Fluorite Objective, 0.30 NA, 3.5 mm WD
 - Detection Objective lens: N16XLWD-PF - 16X Nikon CFI LWD Plan Fluorite Objective, 0.80 NA, 3.0 mm WD
--
+- Tube Lens : Thorlabs ITL200 - Tube Lens, f = 200 mm, External M38 x 0.5 Threads , with thorlabs SM2A20 adaptor
+- Thorlabs 125mm 1inch achromatic doublet lens (AC254-125-A-ML)
+- Thorlabs 150mm 1inch achromatic doublet lens (AC254-150-A-ML)
+- Thorlabs 75mm 1inch achromatic doublet lens (AC254-075-A-ML)
+
+
+
+
+<br class="Apple-interchange-newline">
 
 
 <br class="Apple-interchange-newline">
