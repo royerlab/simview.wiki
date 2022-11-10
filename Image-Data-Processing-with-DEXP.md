@@ -5,7 +5,7 @@ The standard pre-processing pipeline before image analysis consists of fusing th
 [This tutorial](https://royerlab.github.io/dexp/build/html/how_to_guides/processing_multi_view.html) provides a sample dataset from this microscope and the processing instructions.
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/21022743/201181040-767392a9-be08-465a-8aee-1d2f8ab625d3.gif" alt="animated" />
+  <img src="https://user-images.githubusercontent.com/21022743/201188125-463def97-26a4-4450-8f73-3a8023fc1093.gif" alt="animated" />
   <p> Fusion example. Columns show camera 1 and camera 0 and rows light sheet 0 and 1.<p/>
 </div>
 
