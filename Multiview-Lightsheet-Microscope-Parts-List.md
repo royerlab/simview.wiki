@@ -32,7 +32,7 @@
 
 ...
 # Lasers & galvos:
-- Vortran STRADUS VERSALASE MULTIPLE WAVELENGTH LASER SYSTEM (https://www.vortranlaser.com/products/stradus-versalase-multiple-wavelength-laser-system/)
+- Vortran Stardus Versalase Multiple wavelength laser system(https://www.vortranlaser.com/products/stradus-versalase-multiple-wavelength-laser-system/)
 
 - Galvos: 2x Thorlabs GVS212(https://www.thorlabs.com/thorproduct.cfm?partnumber=GVS212)
 
