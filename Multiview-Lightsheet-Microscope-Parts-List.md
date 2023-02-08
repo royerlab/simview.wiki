@@ -12,9 +12,10 @@
 - Detection Objective lens:2x N16XLWD-PF - 16X Nikon CFI LWD Plan Fluorite Objective, 0.80 NA, 3.0 mm WD
 - Tube Lens: 2x Thorlabs ITL200 - Tube Lens, f = 200 mm, External M38 x 0.5 Threads , with thorlabs SM2A20 adaptor
 - 4x Thorlabs 125mm 1inch achromatic doublet lens (AC254-125-A-ML)
-- 4x Thorlabs 150mm 1inch achromatic doublet lens (AC254-150-A-ML)
-- 4x Thorlabs 75mm 1inch achromatic doublet lens (AC254-075-A-ML)
 - 4x Thorlabs 100mm 1inch achromatic doublet lens (AC254-100-A-ML)
+- 2x Thorlabs 150mm 1inch achromatic doublet lens (AC254-150-A-ML)
+- 2x Thorlabs 75mm 1inch achromatic doublet lens (AC254-075-A-ML)
+
 
 
 
